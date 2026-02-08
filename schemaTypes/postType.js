@@ -55,6 +55,18 @@ export const postType = defineType({
           title: 'コードブロック',
           options: {
             withLineNumbers: true, // 行番号表示
+            languageAlternatives: [
+              {title: 'TypeScript', value: 'typescript'},
+              {title: 'JavaScript', value: 'javascript'},
+              {title: 'CSS', value: 'css'},
+              {title: 'HTML', value: 'html'},
+              {title: 'Markdown', value: 'markdown'},
+              {title: 'SQL', value: 'sql'},
+              {title: 'JSON', value: 'json'},
+              {title: 'YAML', value: 'yaml'},
+              {title: 'XML', value: 'xml'},
+              {title: 'Ruby', value: 'ruby'},
+            ],
           }
         }
       ],

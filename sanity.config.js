@@ -1,4 +1,5 @@
 import {defineConfig} from 'sanity'
+import { codeInput } from '@sanity/code-input'
 import {structureTool} from 'sanity/structure'
 import {visionTool} from '@sanity/vision'
 import {schemaTypes} from './schemaTypes'
@@ -10,7 +11,11 @@ export default defineConfig({
   projectId: 'byigdzs0',
   dataset: 'local',
 
-  plugins: [structureTool(), visionTool()],
+  plugins: [
+    structureTool(),
+    visionTool(),
+    codeInput(),
+  ],
 
   schema: {
     types: schemaTypes,
