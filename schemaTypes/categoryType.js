@@ -1,18 +1,18 @@
-import {defineField, defineType} from 'sanity'
+import { defineField, defineType } from 'sanity'
 
-export default defineType({
+export const categoryType = defineType({
   name: 'category',
-  title: 'Category',
+  title: 'カテゴリ',
   type: 'document',
   fields: [
     defineField({
       name: 'title',
-      title: 'Title',
+      title: 'カテゴリ名',
       type: 'string',
     }),
     defineField({
       name: 'description',
-      title: 'Description',
+      title: '説明',
       type: 'text',
     }),
   ],
