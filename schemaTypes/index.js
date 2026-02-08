@@ -1,4 +1,4 @@
-import category from './categoryType'
-import post from './postType'
+import { categoryType } from './categoryType'
+import { postType } from './postType'
 
-export const schemaTypes = [post, category]
+export const schemaTypes = [postType, categoryType]
